@@ -1,0 +1,719 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+    135deg,
+    #25020B,
+    #4D0717,
+    #6D071A,
+    #8C1534);
+
+}
+
+/* ==========================
+   ANIMATED BACKGROUND
+========================== */
+
+.background{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+}
+
+/* ==========================
+   FLOATING CIRCLES
+========================== */
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,.08);
+
+    animation:float 12s infinite ease-in-out;
+
+}
+
+.one{
+
+    width:350px;
+    height:350px;
+
+    top:-120px;
+    left:-120px;
+
+}
+
+.two{
+
+    width:260px;
+    height:260px;
+
+    right:-90px;
+    top:35%;
+
+    animation-delay:2s;
+
+}
+
+.three{
+
+    width:200px;
+    height:200px;
+
+    bottom:-80px;
+    left:40%;
+
+    animation-delay:5s;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(40px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+/* ==========================
+   GLASS CARD
+========================== */
+
+.glass-card{
+
+    width:900px;
+
+    max-width:100%;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.4),
+
+    inset 0 0 25px rgba(255,255,255,.08);
+
+    transition:.5s;
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.glass-card h1{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:40px;
+
+    font-weight:700;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#f4d9df;
+
+    margin-top:8px;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================
+   SEARCH BOX
+========================== */
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    color:white;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s;
+
+}
+
+.search-box input::placeholder{
+
+    color:#ecd6db;
+
+}
+
+.search-box input:focus{
+
+    box-shadow:0 0 18px rgba(255,255,255,.25);
+
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.search-box button{
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:20px;
+
+    background:linear-gradient(
+    135deg,
+    #8C1534,
+    #6D071A);
+
+    transition:.4s;
+
+}
+
+.search-box button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 20px rgba(255,255,255,.25);
+
+}
+/* ==========================
+   WEATHER SECTION
+========================== */
+
+.weather{
+
+    animation:fadeIn .8s ease;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+/* ==========================
+   TOP AREA
+========================== */
+
+.top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.top h2{
+
+    color:#fff;
+
+    font-size:34px;
+
+    font-weight:600;
+
+}
+
+.top p{
+
+    color:#f8dce2;
+
+    margin-top:5px;
+
+}
+
+.top img{
+
+    width:120px;
+
+    height:120px;
+
+    filter:drop-shadow(0 10px 20px rgba(0,0,0,.35));
+
+}
+
+/* ==========================
+   TEMPERATURE
+========================== */
+
+.temperature{
+
+    text-align:center;
+
+    margin:25px 0;
+
+}
+
+.temperature h1{
+
+    font-size:80px;
+
+    color:#fff;
+
+    font-weight:700;
+
+}
+
+.temperature p{
+
+    color:#ffe8ed;
+
+    font-size:22px;
+
+    text-transform:capitalize;
+
+    margin-top:8px;
+
+}
+
+/* ==========================
+   DATE & TIME
+========================== */
+
+.date-time{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-bottom:35px;
+
+    color:#f5dce2;
+
+    font-size:16px;
+
+}
+
+/* ==========================
+   WEATHER GRID
+========================== */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:22px;
+
+}
+
+/* ==========================
+   GLASS INFO CARDS
+========================== */
+
+.card{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:22px;
+
+    padding:22px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Water shine */
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-60%;
+
+    width:80px;
+
+    height:260%;
+
+    background:rgba(255,255,255,.12);
+
+    transform:rotate(25deg);
+
+    transition:.6s;
+
+}
+
+.card:hover::before{
+
+    left:140%;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+.card i{
+
+    font-size:30px;
+
+    color:#FFD6E1;
+
+    margin-bottom:12px;
+
+}
+
+.card h3{
+
+    color:#ffffff;
+
+    font-size:17px;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:#FCE9EE;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+/* ==========================
+   LOADER
+========================== */
+
+.loader{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:40px 0;
+
+}
+
+.spinner{
+
+    width:70px;
+
+    height:70px;
+
+    border:6px solid rgba(255,255,255,.2);
+
+    border-top:6px solid white;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+.loader p{
+
+    margin-top:15px;
+
+    color:white;
+
+}
+
+/* ==========================
+   ERROR BOX
+========================== */
+
+.error{
+
+    background:rgba(255,70,70,.15);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:#fff;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    text-align:center;
+
+    font-size:17px;
+
+    margin-bottom:25px;
+
+    animation:shake .5s;
+
+}
+
+.error i{
+
+    margin-right:8px;
+
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes spin{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes shake{
+
+    0%{transform:translateX(0);}
+    25%{transform:translateX(-6px);}
+    50%{transform:translateX(6px);}
+    75%{transform:translateX(-6px);}
+    100%{transform:translateX(0);}
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+    .glass-card{
+
+        padding:28px;
+
+    }
+
+    .top{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:20px;
+
+    }
+
+    .temperature h1{
+
+        font-size:65px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    .glass-card{
+
+        padding:22px;
+
+        border-radius:25px;
+
+    }
+
+    .glass-card h1{
+
+        font-size:30px;
+
+    }
+
+    .search-box{
+
+        flex-direction:column;
+
+    }
+
+    .search-box button{
+
+        width:100%;
+
+        border-radius:15px;
+
+    }
+
+    .temperature h1{
+
+        font-size:55px;
+
+    }
+
+    .grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .top img{
+
+        width:90px;
+
+        height:90px;
+
+    }
+
+}

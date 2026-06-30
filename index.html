@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+
+    <div class="background">
+
+        <div class="circle one"></div>
+        <div class="circle two"></div>
+        <div class="circle three"></div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="glass-card">
+
+            <h1>Weather Dashboard</h1>
+
+            <p class="subtitle">
+                Real-Time Weather Forecast
+            </p>
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <input type="text"
+                    id="cityInput"
+                    placeholder="Enter City Name">
+
+                <button id="searchBtn">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Loading -->
+
+            <div id="loader" class="loader hidden">
+
+                <div class="spinner"></div>
+                <p>Fetching Weather...</p>
+
+            </div>
+
+            <!-- Error -->
+
+            <div id="error" class="error hidden">
+
+                <i class="fa-solid fa-circle-exclamation"></i>
+
+                <span>City not found.</span>
+
+            </div>
+
+            <!-- Weather Card -->
+
+            <div id="weatherBox" class="weather hidden">
+
+                <div class="top">
+
+                    <div>
+
+                        <h2 id="city">City</h2>
+
+                        <p id="country">Country</p>
+
+                    </div>
+
+                    <img id="icon" src="" alt="">
+
+                </div>
+
+                <div class="temperature">
+
+                    <h1>
+
+                        <span id="temp">0</span>°
+
+                    </h1>
+
+                    <p id="description">
+
+                        Weather
+
+                    </p>
+
+                </div>
+
+                <div class="date-time">
+
+                    <span id="date"></span>
+
+                    <span id="time"></span>
+
+                </div>
+
+                <div class="grid">
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-temperature-half"></i>
+
+                        <h3>Feels Like</h3>
+
+                        <p id="feelsLike"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                        <h3>Humidity</h3>
+
+                        <p id="humidity"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                        <h3>Wind</h3>
+
+                        <p id="wind"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-gauge-high"></i>
+
+                        <h3>Pressure</h3>
+
+                        <p id="pressure"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        <h3>Visibility</h3>
+
+                        <p id="visibility"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-sun"></i>
+
+                        <h3>Sunrise</h3>
+
+                        <p id="sunrise"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                        <h3>Sunset</h3>
+
+                        <p id="sunset"></p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-earth-asia"></i>
+
+                        <h3>Timezone</h3>
+
+                        <p id="timezone"></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
